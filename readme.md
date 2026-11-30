@@ -1,36 +1,28 @@
-<div align="center">
+<a href="https://hezaerd.com"><img src="img/hezaerd.png" alt="Hezaerd, Game Dev" width="100%"></a>
 
-<pre>
-██╗  ██╗███████╗███████╗ █████╗ ███████╗██████╗ ██████╗ 
-██║  ██║██╔════╝╚══███╔╝██╔══██╗██╔════╝██╔══██╗██╔══██╗
-███████║█████╗    ███╔╝ ███████║█████╗  ██████╔╝██║  ██║
-██╔══██║██╔══╝   ███╔╝  ██╔══██║██╔══╝  ██╔══██╗██║  ██║
-██║  ██║███████╗███████╗██║  ██║███████╗██║  ██║██████╔╝
-╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═════╝
-</pre>
+*Jack of all trades, master of none, but oftentimes better than a master of one.*
 
-<p>
-  <a href="https://hezaerd.com">
-    Portfolio
-  </a>
-</p>
+### About
 
-<p>
-<img src="https://readme-typing-svg.herokuapp.com?font=Jetbrain+Mono&size=18&duration=3000&pause=2000&color=F7F7F7&center=true&vCenter=true&random=true&width=800&lines=%5Beven+the+darkest+nights+have+stars%5D;%5Beverything+thats+live+is+designed+to+end%5D;.............................;%5Bwe+are+perpetually+trapped%5D;%5Bspiral+of+life+and+death%5D" alt="cool quotes" />
-</p>
+From Martinique. Full-time Roblox developer and founder of Trio Forge.
 
-<p>
-  <img src="img/banner.jpg">
-</p>
+**Languages** &nbsp; C · C++ · Rust · TypeScript · Java · Lua(u) · Python<br>
+**Engines** &nbsp; Unity · Unreal Engine · Roblox Studio<br>
+**Tools** &nbsp; Git · Perforce · Jira · Trello · Linear
 
-<p>
-  <a href="https://github.com/hezaerd">
-    <img src="https://github-readme-stats.vercel.app/api?username=hezaerd&show_icons=true&theme=graywhite&bg_color=000000&text_color=ffffff&icon_color=ffffff&title_color=ffffff&border_color=ffffff" alt="hezaerd github stats">
-  </a>
-</p>
+### Apps
 
-<p>
-<img src="https://readme-typing-svg.herokuapp.com?font=Jetbrain+Mono&size=18&duration=3000&pause=2000&color=F7F7F7&center=true&vCenter=true&random=true&width=800&lines=%5Bi+love+cats+🐈%5D;%5BGojo+Satoru+4+ever%5D;%5Bi+hate+coffee%5D" alt="random anecdots" />
-</p>
+Small Windows tools and web apps, built in the open.
 
-</div>
+**[Aperture](https://apps.hezaerd.com/aperture/introduction/)** &nbsp; Screenshots, recording and text capture for Windows<br>
+**[Tide](https://apps.hezaerd.com/tide/introduction/)** &nbsp; A tray volume mixer, one slider per app<br>
+**[Cozycal](https://apps.hezaerd.com/cozycal/introduction/)** &nbsp; A cozy, local-first study agenda<br>
+**[Colibri](https://apps.hezaerd.com/colibri/introduction/)** &nbsp; A shared chore planner
+
+[apps.hezaerd.com](https://apps.hezaerd.com) · [source](https://github.com/Hezaerd/apps)
+
+### Contact
+
+[hezaerd@hezaerd.com](mailto:hezaerd@hezaerd.com)
+
+[hezaerd.com](https://hezaerd.com) · [Discord](https://discord.com/users/225942632050720768) · [Spotify](https://open.spotify.com/user/31pzfqspsr5e4rwe3vwbs2wudeki)
